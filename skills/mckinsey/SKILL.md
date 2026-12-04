@@ -62,7 +62,7 @@ Aufbau nach dem **Pyramidenprinzip** (Antwort zuerst):
 7. **KPIs**: woran der Erfolg gemessen wird (Ausgangswert → Zielwert)
 8. **Nächste Schritte** und Entscheidungsvorlage („Freigabe von X bis Datum Y“)
 Format nach Kontext, vorher kurz fragen:
-- Menges-Kontext: Dokument über `menges-dokument`, Präsentation über `menges-praesentation`, Kosten Menges OS über `menges-os-kostenkalkulation`.
+- Menges-Kontext: Dokument über `menges-dokument`, Präsentation über `menges-praesentation`, Kosten über `lasse-kostenkalkulation`.
 - VYRA/privat: Dokument über `lasse-dokument`, Präsentation über `lasse-praesentation`, Zahlen über `lasse-kostenkalkulation`.
 - Kurz gewünscht: direkt im Chat.
 

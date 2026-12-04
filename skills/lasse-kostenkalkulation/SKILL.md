@@ -1,11 +1,11 @@
 ---
 name: lasse-kostenkalkulation
-description: "Erstellt eine interaktive Excel-Kostenkalkulation für ein Software-Projekt oder Produkt von VYRA (Hosting, KI-API, Abos, Lizenzen, Projektstunden), mit Schaltern und 12/36-Monats-Sicht. Bei \"Kostenkalkulation\", \"was kostet das Projekt\", \"rechne die Betriebskosten\" ohne Menges-OS-Bezug. Für Menges OS stattdessen menges-os-kostenkalkulation."
+description: "Erstellt eine interaktive Excel-Kostenkalkulation für ein Software-Projekt oder Produkt (VYRA oder Menges) (Hosting, KI-API, Abos, Lizenzen, Projektstunden), mit Schaltern und 12/36-Monats-Sicht. Bei \"Kostenkalkulation\", \"was kostet das Projekt\", \"rechne die Betriebskosten\"."
 ---
 
 # Kostenkalkulation (neutral)
 
-Baut eine formelbasierte Excel-Datei, die die Kosten eines Projekts oder Produkts berechnet. Ein Job: Kosten rechnen. Für Kundenpreise ist `lasse-angebot` zuständig.
+Baut eine formelbasierte Excel-Datei, die die Kosten eines Projekts oder Produkts berechnet. Ein Job: Kosten rechnen. Für Kundenpreise ist `lasse-angebot` zuständig. Bei Menges-Projekten Ergebnis-Dokumente über `menges-dokument`.
 
 ```
 - [ ] 1. Eingaben sammeln
