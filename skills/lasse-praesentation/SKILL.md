@@ -30,13 +30,18 @@ Standard-Storylines:
 - **Projekt intern:** Status → Erreicht → Probleme/Risiken → Entscheidungen nötig → nächste Schritte.
 
 ### 3. Folien bauen
-- Eine Aussage pro Folie, höchstens etwa 30 Wörter Text, keine Textwüsten.
-- Zahlen als Diagramm oder große Kennzahl, nicht als Tabelle mit 20 Zeilen.
-- Screenshots und Mockups statt Beschreibungen, wo möglich.
-- Einheitliche Schrift, eine Akzentfarbe, viel Weißraum. Titelfolie mit Datum.
-- Sprechernotizen mit 2–4 Sätzen pro Folie.
-- Quellen klein auf der Folie oder gesammelt auf einer Quellenfolie am Ende.
+Gestaltung nach Keynote-/HIG-Prinzipien (Klarheit, Zurückhaltung, Hierarchie) und ruhiger Fintech-Typografie, ohne fremde Markenelemente:
+- Eine Aussage pro Folie, Titel als ganze Aussage, höchstens ~30 Wörter Text.
+- Weißraum ist Gestaltung: großzügige Ränder, ein Blickfang pro Folie.
+- Haarlinien statt Kästen und Füllflächen; Hervorhebung über eine dickere Linie in der Akzentfarbe.
+- Hierarchie über Größe: kleine farbige Dachzeile → Titel 32 pt → Text 16–20 pt → Kennzahlen 64–96 pt.
+- Zahlen als Helden: große Kennzahl, kleine graue Beschriftung. Diagramme ohne Gitter und Werteachse, Werte direkt am Balken, ein Element hervorgehoben, Rest grau.
+- Rhythmus: Kapitelfolien und große Einzel-Aussagen zwischen Inhaltsfolien; nie mehr als zwei gleiche Layouts hintereinander.
+- Eine Akzentfarbe, sonst Neutraltöne. Schrift: Arial oder die Schrift der gewählten CI.
+- Screenshots und Mockups statt Beschreibungen, wo möglich. Sprechernotizen mit 2–4 Sätzen pro Folie.
+- Quellen klein auf der Folie oder auf einer Quellenfolie am Ende.
 - Nichts erfinden: fehlende Zahlen als [Platzhalter] markieren und im Chat nennen.
+- Wer eine fertige Vorlage mit genau diesem Stil will: `menges-praesentation` hat ein Bau-Skript (`scripts/build.js`), dessen Farben und Firmendaten sich für VYRA anpassen lassen.
 
 ### 4. Prüfen
 Jede Folie ansehen: Text passt, nichts überlappt, jede Zahl belegt, die Storyline ist ohne Sprecher verständlich.

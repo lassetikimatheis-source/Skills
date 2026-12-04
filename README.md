@@ -18,6 +18,27 @@
 | `lasse-meeting` | Agenda und Meeting-Mappe |
 | `lasse-kostenkalkulation` | Interaktive Excel-Kostenkalkulation |
 | `lasse-datenschutz-check` | DSGVO-Ampel für Produkte und Projekte |
+| `mckinsey` | Optimierungen finden, Vorschlag mit Business Case (Arbeitsstil einer Strategieberatung) |
+| `jp-morgan` | Business Case, Bewertung, Finanzplan, Investment-Memo (Arbeitsstil einer Investmentbank) |
+| `caveman` | Token sparen, unverändert aus [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) (Apache 2.0) |
+
+`mckinsey` und `jp-morgan` übernehmen nur den Arbeitsstil, es besteht keine Verbindung zu den Unternehmen.
+
+## Kanzlei (Suits)
+
+Anwalts-Skills aus [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal) (Apache 2.0), umbenannt und mit deutscher Vorbemerkung; Änderungen stehen jeweils in `NOTICE`. Keine Rechtsberatung.
+
+| Skill | Original | Wofür |
+|---|---|---|
+| `mike-ross` | review-contract | Vertragsprüfung mit Redlines |
+| `rachel-zane` | triage-nda | NDA-Triage Grün/Gelb/Rot |
+| `jessica-pearson` | legal-risk-assessment | Risikobewertung |
+| `louis-litt` | compliance-check | Compliance-Check |
+| `donna-paulsen` | legal-response | Antworten auf rechtliche Anfragen |
+| `katrina-bennett` | meeting-briefing | Briefing für Verhandlungen |
+| `alex-williams` | brief | Rechtliches Lagebild |
+| `samantha-wheeler` | vendor-check | Verträge je Dienstleister |
+| `gretchen-bodinski` | signature-request | Unterschriftsvorbereitung |
 
 ## Installieren
 
