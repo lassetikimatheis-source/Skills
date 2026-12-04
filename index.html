@@ -46,7 +46,7 @@ button{font:inherit;cursor:pointer}button:focus-visible,input:focus-visible,a:fo
 <p>Alle Skills an einem Ort: links die Entwickler-Skills und Agents zum Installieren, rechts die eigenen Skills für die Arbeit bei Menges.</p>
 <div class="tabs" role="tablist">
 <button class="tab" role="tab" id="t-lasse" data-tab="lasse" aria-selected="true"><b>Lasses Skills</b><span>Entwicklung, Debugging, Design, Agents</span></button>
-<button class="tab m" role="tab" id="t-menges" data-tab="menges" aria-selected="false"><b>Menges Skills</b><span>Dokumente, Meetings, Datenschutz, Mails, Kalkulation</span></button>
+<button class="tab m" role="tab" id="t-menges" data-tab="menges" aria-selected="false"><b>Menges Skills</b><span>Dokumente, Präsentationen, Meetings, Datenschutz, Mails, Kalkulation</span></button>
 </div>
 </div></header>
 
@@ -288,6 +288,7 @@ const M=[
 {n:"Meeting vorbereiten",id:"meeting-vorbereiten",d:"Bereitet GF-, Team- oder Partner-Meetings vor: Agenda plus Unterlagen als Mappe im Menges-Design. Bei Bedarf ist eine Menges-OS-Kostenkalkulation dabei.",f:"GF-Meetings, Partnertermine, Vorstellungen",ex:"Bereite das Meeting mit der Geschäftsführung zu [Thema] vor, Agenda und Unterlagen."},
 {n:"Datenschutz-Vorhaben prüfen",id:"datenschutz-vorhaben-pruefen",d:"Prüft ein Vorhaben (Tool, Anbieter, Prozess) auf DSGVO und die Menges-Datenschutzhinweise. Ergebnis sind eine Ampel, To-dos und Fragen an den Datenschutzbeauftragten.",f:"Neue Tools, KI-Anbieter, Datenflüsse mit Mieterdaten",ex:"Datenschutz prüfen: Wir wollen [Anbieter] für [Tool] nutzen. Ist das DSGVO-konform?"},
 {n:"Mail in meinem Stil",id:"mail-in-meinem-stil",d:"Schreibt geschäftliche E-Mails in deinem Stil, professionell und korrekt. Anrede und Ton passt er an den Empfänger an.",f:"Mails an Eigentümer, Mieter, Handwerker, Kollegen",ex:"Schreib eine Mail an Herrn [Name]: Wir brauchen bis Freitag seine Einschätzung zu [Thema]."},
+{n:"Menges-Präsentation",id:"menges-praesentation",d:"PowerPoint und PDF im Menges-Design, abgestimmt auf menges-dokument: Petrol und Menges-Rot, Logo, Firmendaten. Elf Folientypen von Agenda bis Zeitplan, mit nativen Diagrammen und Sprechernotizen.",f:"GF-Vorlagen, Eigentümerversammlungen, Projektvorstellungen",ex:"Erstelle eine Menges-Präsentation: Vorstellung [Thema] für die Geschäftsführung, 10 Folien."},
 {n:"Menges-OS-Kostenkalkulation",id:"menges-os-kostenkalkulation",d:"Erstellt oder aktualisiert die interne Excel-Kalkulation für Menges OS: Claude-Abo, API-Kosten pro Anfrage, Immoware, Supabase/Hetzner, Deployment und Projektkosten.",f:"Budgetfragen, Angebote, GF-Entscheidungen",ex:"Rechne Menges OS neu: 15 Nutzer, ca. 400 Anfragen pro Monat."}
 ];
 $("mlist").innerHTML=M.map((x,i)=>`<article class="mcard"><h3>${esc(x.n)}</h3><span class="id">${esc(x.id)}</span><p style="margin:0">${esc(x.d)}</p><dl><dt>Gut für</dt><dd>${esc(x.f)}</dd><dt>So startest du ihn</dt><dd><div class="cmd"><code>${esc(x.ex)}</code><button class="cp" data-m="${i}">Kopieren</button></div></dd></dl></article>`).join("");
